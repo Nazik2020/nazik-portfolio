@@ -61,7 +61,7 @@ const Landing = () => {
               </a>
             </div>
             <p className="landing-desc">
-              Third-year Computer Science undergraduate focused on Data Science and Machine Learning. Skilled in data analysis, predictive modeling, and dashboard development, with a passion for solving real-world problems using data. As a Microsoft Learn Student Ambassador, I actively engage in learning, sharing knowledge, and contributing to the tech community.
+              {config.developer.description}
             </p>
             <div className="landing-btns">
               <a href="#work" className="btn-primary">

@@ -18,7 +18,7 @@ export const config = {
         name: "Nazik",
         fullName: "Mohamed Nazik",
         title: "Data Scientist",
-        description: "Third-year Computer Science undergraduate focused on Data Science and Machine Learning. Skilled in data analysis, predictive modeling, and dashboard development, with a passion for solving real-world problems using data. As a Microsoft Learn Student Ambassador, I actively engage in learning, sharing knowledge, and contributing to the tech community."
+        description: "Computer Science undergraduate with hands-on experience in Data Science, Machine Learning, and Artificial Intelligence. Skilled in transforming data into actionable insights, developing predictive models, and building intelligent AI solutions. As a Microsoft Student Ambassador, I am committed to continuous learning, solving real-world problems, and sharing knowledge with the tech community."
     },
     social: {
         github: "Nazik2020",
