@@ -46,6 +46,9 @@ const techList = [
   { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg", color: "#47A248" },
   { name: "Streamlit", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg", color: "#FF4B4B" },
   { name: "Plotly", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg", color: "#3F4F75" },
+  { name: "LangChain", icon: null, color: "#1C8C7C" },
+  { name: "Gemini", icon: null, color: "#4285F4" },
+  { name: "FAISS", icon: null, color: "#0668E1" },
 ];
 
 // Determine valid image URLs for loading

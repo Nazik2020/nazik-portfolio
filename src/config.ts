@@ -12,6 +12,7 @@ import proj11 from "./assets/retinopathy.png";
 import proj12 from "./assets/nooki_poster.jpg";
 import proj13 from "./assets/aspirev_poster.png";
 import proj14 from "./assets/LogGuard AI.png";
+import proj15 from "./assets/articlelenseai.png";
 
 export const config = {
     developer: {
@@ -87,6 +88,15 @@ export const config = {
         }
     ],
     projects: [
+        {
+            id: 15,
+            title: "ArticleLens AI — Intelligent Article Research & Q&A System",
+            category: "Generative AI",
+            technologies: "Python, LangChain, Gemini Flash-Lite, Gemini Embeddings, FAISS, Vector Database, RAG, LLM, NLP, Sentence Transformers, Unstructured, BeautifulSoup4, Streamlit",
+            description: "An end-to-end Retrieval-Augmented Generation (RAG) application that turns user-selected web articles into a searchable FAISS vector knowledge base and generates source-attributed answers. Built with LangChain, Google Gemini Flash-Lite, and 768-dim Gemini Embeddings (benchmarked against local MiniLM-L6-v2), migrating from Map-Reduce to a Stuff chain to cut mean query latency by 91.1%. Features a 3-column Streamlit workspace with article previews, retrieved chunks, and pipeline telemetry.",
+            image: proj15,
+            link: "https://github.com/Nazik2020/EquityAI-Intelligent-Financial-News-Research-Assistant"
+        },
         {
             id: 14,
             title: "LogGuard AI — Hybrid AI-Powered Log Classification & Analytics System",
@@ -225,8 +235,8 @@ export const config = {
         develop: {
             title: "DATA SCIENCE & AI",
             description: "Machine Learning, NLP & Predictive Analytics",
-            details: "Building predictive models, deep learning NLP pipelines, hybrid log classification engines, conversational AI systems, and microservice full-stack architectures using Python, PyTorch, Hugging Face Transformers, Sentence-BERT, FastAPI, Streamlit, Docker, and modern web frameworks.",
-            tools: ["Python", "PyTorch", "Hugging Face", "Sentence Transformers", "FastAPI", "Streamlit", "Plotly", "DBSCAN", "GroqCloud", "Docker", "TensorFlow", "Keras", "CNN", "BERT", "Dialogflow", "NLP", "Scikit-Learn", "Next.js", "TypeScript", "Express", "MongoDB", "Redis", "Supabase", "PostgreSQL", "Pandas", "NumPy", "SQL", "Flask", "Azure"]
+            details: "Building predictive models, RAG pipelines, deep learning NLP systems, hybrid log classification engines, conversational AI assistants, and microservice full-stack architectures using Python, LangChain, Gemini, FAISS, PyTorch, Hugging Face Transformers, FastAPI, Streamlit, Docker, and modern web frameworks.",
+            tools: ["Python", "LangChain", "Gemini", "FAISS", "Vector Database", "RAG", "LLM", "PyTorch", "Hugging Face", "Sentence Transformers", "FastAPI", "Streamlit", "Plotly", "BeautifulSoup", "Unstructured", "DBSCAN", "GroqCloud", "Docker", "TensorFlow", "Keras", "CNN", "BERT", "Dialogflow", "NLP", "Scikit-Learn", "Next.js", "TypeScript", "Express", "MongoDB", "Redis", "Supabase", "PostgreSQL", "Pandas", "NumPy", "SQL", "Flask", "Azure"]
         },
         design: {
             title: "ANALYTICS",

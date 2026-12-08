@@ -7,15 +7,18 @@ import {
   SiGit, SiGithub, SiMicrosoftazure, SiReact as SiReactNative,
   SiDialogflow, SiNextdotjs, SiSupabase, SiVercel,
   SiPytorch, SiFastapi, SiDocker, SiHuggingface, SiRedis, SiExpress,
-  SiStreamlit, SiPlotly
+  SiStreamlit, SiPlotly, SiLangchain, SiGooglegemini
 } from "react-icons/si";
 import { FaJava } from "react-icons/fa";
-import { TbSql, TbWaveSine } from "react-icons/tb";
+import { TbSql, TbWaveSine, TbDatabaseSearch, TbSoup } from "react-icons/tb";
 import "./styles/Technologies.css";
 
 const techStack = [
   // Data Science Core & AI
   { name: "Python", icon: <SiPython color="#3776AB" /> },
+  { name: "LangChain", icon: <SiLangchain color="#2DD4BF" /> },
+  { name: "Google Gemini", icon: <SiGooglegemini color="#4285F4" /> },
+  { name: "FAISS", icon: <TbDatabaseSearch color="#38BDF8" /> },
   { name: "PyTorch", icon: <SiPytorch color="#EE4C2C" /> },
   { name: "Hugging Face", icon: <SiHuggingface color="#FFD21E" /> },
   { name: "TensorFlow", icon: <SiTensorflow color="#FF6F00" /> },
@@ -23,6 +26,7 @@ const techStack = [
   { name: "Pandas", icon: <SiPandas color="#150458" /> },
   { name: "NumPy", icon: <SiNumpy color="#013243" /> },
   { name: "Dialogflow", icon: <SiDialogflow color="#FF9800" /> },
+  { name: "BeautifulSoup", icon: <TbSoup color="#F59E0B" /> },
   { name: "OpenCV", icon: <SiOpencv color="#5C3EE8" /> },
   { name: "Wavelet", icon: <TbWaveSine color="#7A5AF8" /> },
   { name: "Seaborn", icon: <SiPython color="#4C72B0" /> },
